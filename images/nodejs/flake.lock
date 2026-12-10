@@ -5,16 +5,16 @@
       "locked": {
         "lastModified": 1791791250,
         "narHash": "sha256-U2UXhQXYvUsjddsUSwFgjt26Vm1n1NFhLdALPPY01Io=",
-        "ref": "refs/heads/main",
+        "ref": "HEAD",
         "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0",
         "revCount": 356,
         "type": "git",
         "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git"
       },
       "original": {
+        "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0",
         "type": "git",
-        "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git",
-        "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0"
+        "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git"
       }
     },
     "devguard": {
@@ -28,16 +28,16 @@
       "locked": {
         "lastModified": 1794591081,
         "narHash": "sha256-KEReLkrbWWUhkTRbtRBkvP4zTskirGQGM0eRQ7USP2Y=",
-        "ref": "refs/heads/main",
+        "ref": "HEAD",
         "rev": "113c19d90f439d48afcb6ba0dd5d9660dab84c98",
         "revCount": 6453,
         "type": "git",
         "url": "https://gitlab.opencode.de/oci-community/images/l3montree/devguard/devguard.git"
       },
       "original": {
+        "rev": "113c19d90f439d48afcb6ba0dd5d9660dab84c98",
         "type": "git",
-        "url": "https://gitlab.opencode.de/oci-community/images/l3montree/devguard/devguard.git",
-        "rev": "113c19d90f439d48afcb6ba0dd5d9660dab84c98"
+        "url": "https://gitlab.opencode.de/oci-community/images/l3montree/devguard/devguard.git"
       }
     },
     "nixpkgs": {
@@ -74,11 +74,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1794537146,
-        "narHash": "sha256-Wpz/7x/YWnDIBu7yj6ixe8j6fIMsidd9Y+o1PqPF3iM=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "d5cc6833999746cffdfe0598f7bc801a57b887a9",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {

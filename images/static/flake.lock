@@ -5,25 +5,25 @@
       "locked": {
         "lastModified": 1791791250,
         "narHash": "sha256-U2UXhQXYvUsjddsUSwFgjt26Vm1n1NFhLdALPPY01Io=",
-        "ref": "refs/heads/main",
+        "ref": "HEAD",
         "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0",
         "revCount": 356,
         "type": "git",
         "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git"
       },
       "original": {
+        "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0",
         "type": "git",
-        "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git",
-        "rev": "21f38fed9c32a39a694ba0fec32b933bfc0dbcd0"
+        "url": "https://gitlab.opencode.de/oci-community/tools/container-hardening-work-bench.git"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1793540411,
-        "narHash": "sha256-fiPJ88izTVucjeo2EQ3jk4aWmLg03I1D4vxnX2QjEgE=",
+        "lastModified": 1796541329,
+        "narHash": "sha256-MUOpxIfAgUwK21CCfOOVW5fUuVQZp0NF0aIqd5iCPYA=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0bb2eedc20e4739f29e8045034f2828ad7054f8f",
+        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
         "type": "github"
       },
       "original": {
